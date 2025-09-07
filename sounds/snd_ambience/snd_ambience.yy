@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"snd_ambience",
+  "audioGroupId":{
+    "name":"audiogroup_atrophy",
+    "path":"audiogroups/audiogroup_atrophy",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":193.26796,
+  "name":"snd_ambience",
+  "parent":{
+    "name":"Atrophy",
+    "path":"folders/Sounds/Atrophy.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_ambience.wav",
+  "type":0,
+  "volume":0.4,
+}

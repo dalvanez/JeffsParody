@@ -1,0 +1,1 @@
+if (client!=-1) network_destroy(client);

@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"snd_motor",
+  "audioGroupId":{
+    "name":"audiogroup_atrophy",
+    "path":"audiogroups/audiogroup_atrophy",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":18.137188,
+  "name":"snd_motor",
+  "parent":{
+    "name":"Atrophy",
+    "path":"folders/Sounds/Atrophy.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_motor.wav",
+  "type":0,
+  "volume":0.25,
+}

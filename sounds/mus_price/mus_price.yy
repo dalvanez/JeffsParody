@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"mus_price",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":67.115875,
+  "name":"mus_price",
+  "parent":{
+    "name":"Main Screen",
+    "path":"folders/Sounds/Music/Main Screen.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mus_price.wav",
+  "type":0,
+  "volume":0.36,
+}

@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"snd_correct",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":0.46154195,
+  "name":"snd_correct",
+  "parent":{
+    "name":"Correct",
+    "path":"folders/Sounds/Gameshow/Correct.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_correct.wav",
+  "type":0,
+  "volume":1.0,
+}

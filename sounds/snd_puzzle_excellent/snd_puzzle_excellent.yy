@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"snd_puzzle_excellent",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":0.7062132,
+  "name":"snd_puzzle_excellent",
+  "parent":{
+    "name":"Correct",
+    "path":"folders/Sounds/Gameshow/Correct.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_puzzle_excellent.wav",
+  "type":0,
+  "volume":1.0,
+}

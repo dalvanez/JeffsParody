@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"mus_lobby",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":144.03339,
+  "name":"mus_lobby",
+  "parent":{
+    "name":"Music",
+    "path":"folders/Sounds/Music.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mus_lobby.mp3",
+  "type":0,
+  "volume":0.4,
+}

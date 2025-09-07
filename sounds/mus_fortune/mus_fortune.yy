@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"mus_fortune",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":135.85995,
+  "name":"mus_fortune",
+  "parent":{
+    "name":"Main Screen",
+    "path":"folders/Sounds/Music/Main Screen.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mus_fortune.mp3",
+  "type":0,
+  "volume":0.4,
+}
